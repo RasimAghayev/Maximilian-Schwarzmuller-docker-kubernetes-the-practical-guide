@@ -1,3 +1,5 @@
+![Views](https://hits.sh/github.com/RasimAghayev/Maximilian-Schwarzmuller-docker-kubernetes-the-practical-guide.svg?label=views&color=0e75b6)
+
 ---
 title: "Maximilian Schwarzmüller - Docker & Kubernetes: The Practical Guide [2022 Edition]"
 author: "Rasim Aghayev"

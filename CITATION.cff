@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Maximilian-Schwarzmuller-docker-kubernetes-the-practical-guide"
+abstract: " "
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/Maximilian-Schwarzmuller-docker-kubernetes-the-practical-guide"
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
